@@ -221,35 +221,6 @@ h1 span {
   box-shadow: var(--shadow);
 }
 
-.disclosure {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 20px 24px;
-  border: 1px solid #e4d8f3;
-  border-radius: 20px;
-  background: rgba(248, 244, 255, 0.84);
-}
-
-.disclosure p {
-  margin: 0;
-  color: #5f526c;
-  font-size: 14px;
-}
-
-.disclosure-icon {
-  width: 32px;
-  height: 32px;
-  flex: 0 0 32px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--purple);
-  color: var(--white);
-  font-family: Georgia, serif;
-  font-weight: 700;
-}
-
 .section {
   padding: 110px 0;
 }
@@ -583,10 +554,6 @@ footer > p {
 
   .text-link {
     text-align: center;
-  }
-
-  .disclosure {
-    align-items: flex-start;
   }
 
   .section {
