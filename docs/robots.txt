@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://flaty.github.io/anonpaw-site/sitemap.xml
